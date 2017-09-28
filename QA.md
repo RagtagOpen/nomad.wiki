@@ -1,0 +1,45 @@
+# Issue/Bug Writing
+
+Here is the template for reporting issues:
+
+```
+**Description**
+
+
+**Steps**
+
+
+**Actual Results**
+
+
+**Expected Results**
+
+```
+
+It may be helpful to screen shot any issues that are seen.
+
+# Scope of Sites
+
+## Roles
+
+Roles include:
+
+* Unauthenticated user - this is a casual browser that is no logged in
+* User - either a driver or rider
+* Admin - Authenticated user that is an admin
+
+# X-Code and Simulator
+
+The following link may be beneficial: http://www.macinstruct.com/node/494
+
+Depending on what version of X-Code you are using Simulator may have moved from [package contents] > Applications to [package contents] > Developer > Applications
+
+If testing, the latitude/longitude that would get entered into custom location would be 37.8726 / -122.2747.
+
+## Geolocation
+
+If having issue in iOS Safari:
+
+General > Privacy > Location Services > Safari > set to While Using the App
+General > Safari > Clear history and web site data
+NOTE: test was only performed on Safari, not Chrome
