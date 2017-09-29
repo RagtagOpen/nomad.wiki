@@ -1,3 +1,14 @@
+# Test Plan
+
+This is a basic test plan to assist with testing. 
+
+Adhoc, edge case, and out-of-bound testing are encouraged; if you have any questions, please contact Erin or post in the testing channel.
+
+Before performing any security testing please contact Erin.
+
+
+## General Test Plan
+
 * Unauthenticated User
   * sign in using Google
   * sign in using Facebook
