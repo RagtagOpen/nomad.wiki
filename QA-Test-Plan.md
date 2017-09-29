@@ -12,8 +12,8 @@
   * sign up for a ride
   * sign up for multiple rides
   * can delete profile
-  * gets notifications
-  what happens when a user tries to sign up for a ride that doesn't have enough space for them
+  * gets notifications (emails)
+  * what happens when a user tries to sign up for a ride that doesn't have enough space for them
 * Authenticated User - Driver
   * create a ride
   * create multiple rides
@@ -21,3 +21,14 @@
   * can allow a rider
   * can deny a rider
   * what happens when you delete a profile with an active ride; notification to riders?
+* Authenticated User - Driver
+  * Create destination
+  * Purge users
+  * Can make other users an admin
+
+Browsers:
+* Chrome
+* Firefox
+* Safari
+* Android browser
+* iOS (iPhone) browser
