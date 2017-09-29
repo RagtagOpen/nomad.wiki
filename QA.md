@@ -1,3 +1,10 @@
+# At a glance
+
+* Test site:
+  * https://ragtag-carpool.herokuapp.com/
+
+
+
 # Issue/Bug Writing
 
 Here is the template for reporting issues:
@@ -18,7 +25,7 @@ Here is the template for reporting issues:
 
 It may be helpful to screen shot any issues that are seen.
 
-# Scope of Sites
+# Scope of Site
 
 ## Roles
 
