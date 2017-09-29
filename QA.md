@@ -4,7 +4,9 @@
   * https://ragtag-carpool.herokuapp.com/
 * Bug tracking:
   * https://github.com/RagtagOpen/nomad/issues
-  * Sign up for an account and send me your github username for access
+  * Sign up for an account and send Erin your github username for access
+* Security testing:
+  * Before performing any security testing please contact Erin
 
 # Issue/Bug Writing
 
