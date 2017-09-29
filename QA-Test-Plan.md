@@ -13,6 +13,7 @@
   * sign up for multiple rides
   * can delete profile
   * gets notifications
+  what happens when a user tries to sign up for a ride that doesn't have enough space for them
 * Authenticated User - Driver
   * create a ride
   * create multiple rides
