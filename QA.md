@@ -2,8 +2,9 @@
 
 * Test site:
   * https://ragtag-carpool.herokuapp.com/
-
-
+* Bug tracking:
+  * https://github.com/RagtagOpen/nomad/issues
+  * Sign up for an account and send me your github username for access
 
 # Issue/Bug Writing
 
