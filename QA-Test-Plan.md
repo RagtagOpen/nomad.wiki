@@ -1,0 +1,22 @@
+* Unauthenticated User
+  * sign in using Google
+  * sign in using Facebook
+  * cannot access /admin
+  * can search Rides
+* Authenticated User
+  * sign in using Google
+  * sign in using Facebook
+  * cannot access /admin
+  * can search Rides
+* Authenticated User - Rider
+  * sign up for a ride
+  * sign up for multiple rides
+  * can delete profile
+  * gets notifications
+* Authenticated User - Driver
+  * create a ride
+  * create multiple rides
+  * can delete profile
+  * can allow a rider
+  * can deny a rider
+  * what happens when you delete a profile with an active ride; notification to riders?
