@@ -13,7 +13,7 @@
 ## Bugs...
 
 Since this will be used for campaigns and contain user information, we have created labels to identify type of issues to flag:
-* *privacy* - an issue disclosing user information
+* *privacy* - an issue disclosing user data, or putting user data at risk
 * *confidential* - an issue disclosing information about Nomad or the campaign
 * *security* - an issue to track a weakness or vulnerability in Nomad
 * *bug* - a functional issue in the operations of Nomad
