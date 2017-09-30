@@ -1,7 +1,8 @@
 # At a glance
 
-* Test site:
-  * https://ragtag-carpool.herokuapp.com/
+* Current test site:
+  * https://nomad.ragtag.org (eventually will be only production, but is currently the main test site)
+  * https://nomad-staging.ragtag.org
 * Bug tracking:
   * https://github.com/RagtagOpen/nomad/issues
   * Sign up for an account and send Erin your github username for access
