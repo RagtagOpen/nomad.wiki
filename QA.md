@@ -28,6 +28,10 @@ Here is the template for reporting issues:
 
 It may be helpful to screen shot any issues that are seen.
 
+Please include the environment: Operating system (version) and browser (version)
+
+
+
 # Scope of Site
 
 ## Roles
@@ -38,7 +42,13 @@ Roles include:
 * User - either a driver or rider
 * Admin - Authenticated user that is an admin
 
-# X-Code and Simulator
+# Tools
+
+* Browser testing tools:
+  * https://www.browserstack.com/
+  * https://saucelabs.com/
+
+## X-Code and Simulator
 
 The following link may be beneficial: http://www.macinstruct.com/node/494
 
@@ -46,7 +56,7 @@ Depending on what version of X-Code you are using Simulator may have moved from 
 
 If testing, the latitude/longitude that would get entered into custom location would be 37.8726 / -122.2747.
 
-## Geolocation
+### Geolocation
 
 If having issue in iOS Safari:
 
