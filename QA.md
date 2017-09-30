@@ -16,8 +16,8 @@ Since this will be used for campaigns and contain user information, we have crea
 * *privacy* - an issue disclosing user information
 * *confidential* - an issue disclosing information about Nomad or the campaign
 * *security* - an issue to track a weakness or vulnerability in Nomad
-* *bug* - a function issue in the operations of Nomad
-* *priority* - an issue that my be resolved prior to being used by a campaign and handling user information
+* *bug* - a functional issue in the operations of Nomad
+* *priority* - an issue that must be resolved prior to being used by a campaign and handling user information
 * *enhancement* - a request to improve or add functionality to Nomad
 
 Here is the template for reporting issues:
