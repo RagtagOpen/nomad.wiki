@@ -1,0 +1,31 @@
+As of now, these are the known endpoints:
+
+```
+./nomad/app/admin/views.py:26:@admin_bp.route('/admin/')
+./nomad/app/admin/views.py:35:@admin_bp.route('/admin/users/<uuid>')
+./nomad/app/admin/views.py:46:@admin_bp.route('/admin/users/<uuid>/purge', methods=['GET', 'POST'])
+./nomad/app/admin/views.py:106:@admin_bp.route('/admin/users/<user_uuid>/role/<role_name>/toggle')
+./nomad/app/admin/views.py:125:@admin_bp.route('/admin/users')
+./nomad/app/admin/views.py:143:@admin_bp.route('/admin/destinations')
+./nomad/app/admin/views.py:161:@admin_bp.route('/admin/destinations/new', methods=['GET', 'POST'])
+./nomad/app/admin/views.py:189:@admin_bp.route('/admin/destinations/<uuid>', methods=['GET', 'POST'])
+./nomad/app/admin/views.py:226:@admin_bp.route('/admin/destinations/<uuid>/delete', methods=['GET', 'POST'])
+./nomad/app/admin/views.py:250:@admin_bp.route('/admin/destinations/<uuid>/hide')
+./nomad/app/admin/views.py:264:@admin_bp.route('/admin/destinations/<uuid>/unhide')
+./nomad/app/auth/views.py:35:@auth_bp.route('/login')
+./nomad/app/auth/views.py:44:@auth_bp.route('/logout')
+./nomad/app/auth/views.py:50:@auth_bp.route('/authorize/<provider>')
+./nomad/app/auth/views.py:58:@auth_bp.route('/callback/<provider>')
+./nomad/app/auth/views.py:99:@auth_bp.route('/profile', methods=['GET', 'POST'])
+./nomad/app/auth/views.py:136:@auth_bp.route('/profile/delete', methods=['GET', 'POST'])
+./nomad/app/auth/views.py:183:@auth_bp.route('/privacy.html')
+./nomad/app/carpool/views.py:30:@pool_bp.route('/', methods=['GET', 'POST'])
+./nomad/app/carpool/views.py:35:@pool_bp.route('/carpools/find')
+./nomad/app/carpool/views.py:40:@pool_bp.route('/carpools/starts.geojson')
+./nomad/app/carpool/views.py:95:@pool_bp.route('/carpools/mine', methods=['GET', 'POST'])
+./nomad/app/carpool/views.py:103:@pool_bp.route('/carpools/new', methods=['GET', 'POST'])
+./nomad/app/carpool/views.py:153:@pool_bp.route('/carpools/<uuid>', methods=['GET', 'POST'])
+./nomad/app/carpool/views.py:160:@pool_bp.route('/carpools/<carpool_uuid>/newrider', methods=['GET', 'POST'])
+./nomad/app/carpool/views.py:203:@pool_bp.route('/carpools/<carpool_uuid>/request/<request_uuid>/<action>',
+./nomad/app/carpool/views.py:313:@pool_bp.route('/carpools/<uuid>/cancel', methods=['GET', 'POST'])
+```
