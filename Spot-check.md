@@ -45,3 +45,8 @@ The following are spot checks to do on production before deliver:
 * Sign in as admin 
 * Ensure the user1 does not exist in the admin list
 
+## Intercom
+
+* sign into intercom.io as user1
+* user2 load nomad site and start a conversation
+* user1 chat back to user2
