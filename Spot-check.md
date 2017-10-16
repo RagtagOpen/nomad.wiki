@@ -35,7 +35,7 @@ As a reminder any user, destination, or carpool that is created on Production fo
 # Verify user2 gets email from ragtag for carpool change; ensure all info is correct
 
 * User1 delete carpool
-# Verify user2 gets email from ragtag for carpool being removed; ensure all info is correct
+* Verify user2 gets email from ragtag for carpool being removed; ensure all info is correct
 
 ## Delete profile
 * Sign in as User1
