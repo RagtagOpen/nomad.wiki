@@ -1,4 +1,6 @@
-The following are spot checks to do on production before deliver:
+The following are spot checks to do on production (nomad.ragtag.org) before delivery.
+
+As a reminder any user, destination, or carpool that is created on Production for these tests MUST be removed prior to delivery.
 
 ## Create a carpool
 * Sign in with FB as a new user
@@ -50,3 +52,6 @@ The following are spot checks to do on production before deliver:
 * sign into intercom.io as user1
 * user2 load nomad site and start a conversation
 * user1 chat back to user2
+
+## Google Analytics
+* Ensure stats are being recorded for production in Google Analytics (UA-107712750-2)
